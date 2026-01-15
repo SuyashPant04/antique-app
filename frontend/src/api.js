@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL:'product-app-production-7368.up.railway.app',
+  baseURL:'https://product-app-production-7368.up.railway.app',
 });
 
 // Get all products
