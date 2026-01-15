@@ -9,9 +9,14 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// CORS configuration - allow only frontend on port 5174
+// CORS configuration - allow multiple origins
 const corsOptions = {
-  origin: 'http://localhost:5174',
+  origin: [
+    'http://localhost:5174',
+    'https://antique-app-git-main-suyash-pants-projects.vercel.app',
+    'https://antique-app-iota.vercel.app',
+    'https://antique-ddhllk43w-suyash-pants-projects.vercel.app',
+  ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   allowedHeaders: ['Content-Type'],
